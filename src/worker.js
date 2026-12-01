@@ -50,6 +50,8 @@ export async function runChecks(site, env, url) {
   checks.push(
     !onWorkersDev && (!siteHost || url.host === siteHost)
       ? { name: "Your own domain", status: "pass", detail: `This page is served from ${url.host}.` }
+      : onWorkersDev && url.host === siteHost
+      ? { name: "Your own domain", status: "info", detail: "The site is on a free workers.dev address. That's fine for testing. Connect your own domain when you're ready (Workers > your site > Domains)." }
       : { name: "Your own domain", status: onWorkersDev ? "fail" : "info", detail: onWorkersDev ? "The site is on a temporary workers.dev address. Connect your domain in Cloudflare (Workers > your site > Domains)." : `This page is on ${url.host}, but site.url says ${siteHost}. Make them match.` }
   );
   checks.push(
