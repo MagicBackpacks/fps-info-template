@@ -1,0 +1,19 @@
+{
+  // Fair Price Sites: Info site template.
+  // "name" becomes the site's name in your Cloudflare account. Lowercase letters, numbers and dashes only.
+  "name": "my-business-site",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public" },
+  "observability": { "enabled": true },
+
+  // Contact form storage. Setup creates this list in YOUR Cloudflare account and pastes its id here.
+  "kv_namespaces": [
+    { "binding": "MESSAGES", "id": "PASTE_YOUR_KV_ID_HERE" }
+  ],
+
+  // Optional: emails you about each contact form message.
+  "send_email": [
+    { "name": "EMAIL" }
+  ]
+}

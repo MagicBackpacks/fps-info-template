@@ -1,0 +1,74 @@
+{
+  "business": {
+    "name": "[YOUR BUSINESS NAME]",
+    "tagline": "[ONE SHORT LINE ABOUT WHAT YOU DO]",
+    "description": "[TWO SENTENCES FOR GOOGLE: WHAT YOU DO AND WHERE]",
+    "phone": "[YOUR PHONE, LIKE (208) 555-0123]",
+    "email": "[YOUR PUBLIC EMAIL]",
+    "address": {
+      "street": "",
+      "city": "[YOUR CITY]",
+      "region": "[YOUR STATE]",
+      "postalCode": ""
+    },
+    "serviceArea": "[THE AREA YOU SERVE, LIKE TWIN FALLS AND THE MAGIC VALLEY]",
+    "hours": [
+      { "days": "Monday to Friday", "time": "[LIKE 8am to 5pm]" },
+      { "days": "Saturday", "time": "[LIKE By appointment]" },
+      { "days": "Sunday", "time": "Closed" }
+    ],
+    "notifyEmail": "[EMAIL THAT GETS CONTACT FORM ALERTS]",
+    "alertFrom": ""
+  },
+  "site": {
+    "url": "[YOUR WEBSITE ADDRESS, LIKE https://example.com]",
+    "showSetupCheck": true,
+    "hideFromSearch": false,
+    "notice": ""
+  },
+  "theme": {
+    "primary": "#2a62d0",
+    "accent": "#1d7656",
+    "background": "#f7f9fc",
+    "text": "#13233a",
+    "font": "friendly"
+  },
+  "hero": {
+    "headline": "[YOUR MAIN HEADLINE]",
+    "subheadline": "[ONE OR TWO SENTENCES ON WHY PEOPLE PICK YOU]",
+    "buttonText": "Get in touch",
+    "image": "/images/hero.svg",
+    "imageAlt": "[DESCRIBE THE PHOTO FOR PEOPLE WHO CAN'T SEE IT]"
+  },
+  "services": {
+    "title": "What we do",
+    "items": [
+      { "name": "[SERVICE 1]", "description": "[ONE OR TWO SENTENCES]", "price": "" },
+      { "name": "[SERVICE 2]", "description": "[ONE OR TWO SENTENCES]", "price": "" },
+      { "name": "[SERVICE 3]", "description": "[ONE OR TWO SENTENCES]", "price": "" }
+    ]
+  },
+  "about": {
+    "title": "About us",
+    "text": "[A SHORT PARAGRAPH ABOUT YOU AND YOUR BUSINESS]",
+    "image": "",
+    "imageAlt": ""
+  },
+  "reviews": {
+    "title": "What customers say",
+    "items": []
+  },
+  "faq": {
+    "title": "Questions people ask",
+    "items": [
+      { "q": "[A QUESTION CUSTOMERS OFTEN ASK]", "a": "[YOUR ANSWER]" },
+      { "q": "[ANOTHER QUESTION]", "a": "[YOUR ANSWER]" }
+    ]
+  },
+  "contact": {
+    "title": "Get in touch",
+    "intro": "Send a message and we'll get back to you, usually within one business day.",
+    "successMessage": "Thanks! Your message is on its way. We'll reply soon."
+  },
+  "social": []
+}
